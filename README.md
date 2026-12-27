@@ -16,5 +16,7 @@
 
 <h3 align="center">🛠️ Certificates</h3>
 
+<p align="center">
 <img width="150" height="150" alt="ccna_med" src="https://github.com/user-attachments/assets/70428605-f991-4316-ba70-143eb13e1fa1" />
+</p>
 
