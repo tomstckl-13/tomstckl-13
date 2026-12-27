@@ -1,6 +1,5 @@
 <h1 align="center">Hello, I am Thomas 👋</h1>
 
-<h3 align="center">🛠️ Skills</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php" alt="PHP" title="PHP" width="48" height="48" />
@@ -14,7 +13,7 @@
   <img src="https://skillicons.dev/icons?i=linux" alt="Linux" title="Linux" width="48" height="48" />
 </p>
 
-<h3 align="center">🛠️ Certificates</h3>
+<h3 align="center">Certificates</h3>
 
 <p align="center">
 <img width="150" height="150" alt="ccna_med" src="https://github.com/user-attachments/assets/70428605-f991-4316-ba70-143eb13e1fa1" />
