@@ -12,5 +12,9 @@
   <img src="https://skillicons.dev/icons?i=mysql" alt="SQL" title="SQL" width="48" height="48" />
   <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="48" height="48" />
   <img src="https://skillicons.dev/icons?i=linux" alt="Linux" title="Linux" width="48" height="48" />
-  <img src="https://github.com/user-attachments/assets/074a9a98-fb03-4b80-bb1e-a1e25472a214" alt="CCNA" title="CCNA" width="48" height="48" />
 </p>
+
+<h3 align="center">🛠️ Certificates</h3>
+
+<img width="150" height="150" alt="ccna_med" src="https://github.com/user-attachments/assets/70428605-f991-4316-ba70-143eb13e1fa1" />
+
